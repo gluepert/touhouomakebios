@@ -4,7 +4,7 @@ site_url: https://gluepert.github.io/touhouomakebios
 
 nav:
   - Home: index.md
-  - Rumia: Rumia/index.md
+  - Prismriver Sisters: Prismriver Sisters/index.md
 
 theme:
   name: material
