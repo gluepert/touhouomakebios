@@ -2,6 +2,7 @@
 
 ## Prologue
 -0-
+
 Every day in Gensokyo was more noisy than expected.
 Any mysterious visitor would be confused with a ghost of summertime. 
 
@@ -9,6 +10,7 @@ All of that equates to just a normal summer.
 The outskirts were enveloped in scarlet illusion. 
 
 -1-
+
 In the eastern mountains, far from any human habitation,
 is where the isolated Hakurei Shrine lies. 
 
@@ -22,6 +24,7 @@ And one summer day, without a sound, a turbulent, mysterious mist began to envel
 It was almost as if Gensokyo itself was loathing the light of day. 
 
 -2- 
+
 The shrine maiden of the Hakurei Shrine, Reimu Hakurei was living a mostly peaceful life.
 At this shrine, seldom visited by those come to pray, she was sometimes bored, sometimes not bored, and generally living in a carefree manner. 
 
@@ -39,6 +42,7 @@ With her body surrounded by the mysterious mist,
 The sharp-witted girl, relying on her senses, set off in the direction of the lake. 
 
 -3-
+
 As one of the few residents of the forest, the normal girl Marisa Kirisame normally flew through the sky. 
 
 When she realized that she couldn't see any of the lake all of a sudden due to the mist, the normal-witted girl thought that there might be something happening on the island floating in the lake. 
@@ -53,6 +57,7 @@ The girl set off as if there might just be something valuable to find.
 Or, rather, she actually went looking for it. 
 
 -4-
+
 The lake was entirely covered by the mysterious mist.
 This mysterious energy was so strong that a normal human would only survive for about 30 minutes, but less ordinary humans too would have about thirty minutes. 
 
@@ -116,11 +121,10 @@ She likes playing tricks and often toys with frogs. She freezes them instantly, 
 Total of four card attacks. 
 
 
-Chinese Girl
-## Hong Meiling
+## Chinese Girl, Hong Meiling
 ![Alt Tag](assets/Th06Meiling.png)
-Ability: Usage of Qi
 
+Ability: Usage of Qi
 
 Stage 3 boss. A Chinese-looking youkai.
 
@@ -133,8 +137,7 @@ Unnamed Devil Mid-Boss (Koakuma)
 ![Alt Tag](assets/Th06Koakuma.png)
 
 
-The Girl of Knowledge and Shade
-## Patchouli Knowledge
+## The Girl of Knowledge and Shade, Patchouli Knowledge
 ![Alt Tag](assets/Th06Patchouli.png)
 
 Ability: Manipulating fire, water, wood, metal, earth, sun, and moon
@@ -150,11 +153,10 @@ Maybe her windowless library room is dusty. No, obviously, it's very dusty. But 
 Total of twenty-one card attacks. 
 
 
-Maid of the Scarlet Devil Mansion
-## Sakuya Izayoi
+## Maid of the Scarlet Devil Mansion, Sakuya Izayoi
 ![Alt Tag](assets/Th06Sakuya.png)
 
-Ability: Time manipulation
+> Ability: Time manipulation
 
 5th stage boss. Plays the role of a human maid about 10 to 20 years old.
 
@@ -190,12 +192,10 @@ Well, in fact, she is not.
 Total of ten card attacks. 
 
 
-Sister of the Devil
-## Flandre Scarlet
+## Sister of the Devil, Flandre Scarlet
 ![Alt Tag](assets/Th06Flandre.png)
 
 Ability: Destroying absolutely anything
-
 
 The Extra Boss. Also the Mistress's younger sister.
 
