@@ -4,6 +4,7 @@ site_url: https://gluepert.github.io/touhouomakebios
 
 nav:
   - Home: index.md
+  - Embodiment of Scarlet Devil: Embodiment of Scarlet Devil/index.md
   - Prismriver Sisters: Prismriver Sisters/index.md
 
 theme:
