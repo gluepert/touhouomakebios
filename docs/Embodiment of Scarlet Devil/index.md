@@ -71,7 +71,9 @@ In the very center of it all is an island, rejected by mankind simply because th
 Inside the mansion that knows neither day nor night, "she" was there. 
 
 
-## Eternal Shrine Maiden, Reimu Hakurei
+## Reimu Hakurei
+Eternal Shrine Maiden
+
 ![Alt Tag](assets/Th06Reimu.png "Reimu")
 
 Shrine maiden of the Hakurei Shrine, and protagonist of the Touhou series. She appears quite carefree on the outside, and indeed deep down, she really is carefree. She lives in her shrine and is rarely visited by anyone, which causes her to be out of touch with current social norms. Even though she only extinguished certain sparks of conflict because they seemed to befall her without warning, her actions have generally resulted in preventing the residents of Gensokyo from visiting human settlements, and keeping outsiders away from wandering into Gensokyo.
@@ -79,7 +81,9 @@ Shrine maiden of the Hakurei Shrine, and protagonist of the Touhou series. She a
 Charms and the yin-yang orb are her weapons. Additionally, she has the ability to fly in the air. 
 
 
-## The Strange Magician, Marisa Kirisame
+## Marisa Kirisame
+The Strange Magician
+
 ![Alt Tag](assets\Th06Marisa.png "Marisa")
 
 A girl who lives in isolation from other people, as is the fate of a magician.
@@ -90,7 +94,9 @@ Above all else, Reimu is her favorite "plaything" (?), so she often goes to hang
 Weapons are magic. I live because everything in life is playful. 
 
 
-## Youkai of the Dusk, Rumia
+## Rumia
+Youkai of the Dusk
+
 ![Alt Tag](assets/Th06Rumia.png)
 
 Ability: Manipulating darkness
@@ -104,10 +110,13 @@ There is no evidence of her ability to manipulate darkness in the game, but in t
 Total of three card attacks. 
 
 Unnamed Fairy Mid-Boss (Daiyousei)
-![Alt Tag](assets/Th06Daiyousei.png
+
+![Alt Tag](assets/Th06Daiyousei.png)
 
 
-## Ice Spirit of the Lake, Cirno
+## Cirno
+Ice Spirit of the Lake
+
 ![Alt Tag](assets/Th06Cirno.png)
 
 Ability: Manipulating cold
@@ -121,7 +130,9 @@ She likes playing tricks and often toys with frogs. She freezes them instantly, 
 Total of four card attacks. 
 
 
-## Chinese Girl, Hong Meiling
+## Hong Meiling
+Chinese Girl
+
 ![Alt Tag](assets/Th06Meiling.png)
 
 Ability: Usage of Qi
@@ -134,10 +145,13 @@ Total of seven card attacks.
 
 
 Unnamed Devil Mid-Boss (Koakuma)
+
 ![Alt Tag](assets/Th06Koakuma.png)
 
 
-## The Girl of Knowledge and Shade, Patchouli Knowledge
+## Patchouli Knowledge
+The Girl of Knowledge and Shade
+
 ![Alt Tag](assets/Th06Patchouli.png)
 
 Ability: Manipulating fire, water, wood, metal, earth, sun, and moon
@@ -153,7 +167,9 @@ Maybe her windowless library room is dusty. No, obviously, it's very dusty. But 
 Total of twenty-one card attacks. 
 
 
-## Maid of the Scarlet Devil Mansion, Sakuya Izayoi
+## Sakuya Izayoi
+Maid of the Scarlet Devil Mansion
+
 ![Alt Tag](assets/Th06Sakuya.png)
 
 > Ability: Time manipulation
@@ -171,8 +187,9 @@ Due to the nature of the mistress of the house, it is arguable whether she serve
 Total of nine card attacks. 
 
 
-Eternally Young Scarlet Moon
 ## Remilia Scarlet
+Eternally Young Scarlet Moon
+
 ![Alt Tag](assets/Th06Remilia.png)
 
 Ability: Manipulation of fate
@@ -192,7 +209,9 @@ Well, in fact, she is not.
 Total of ten card attacks. 
 
 
-## Sister of the Devil, Flandre Scarlet
+## Flandre Scarlet
+Sister of the Devil
+
 ![Alt Tag](assets/Th06Flandre.png)
 
 Ability: Destroying absolutely anything
