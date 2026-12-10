@@ -23,7 +23,7 @@ theme:
     - content.code.copy
   palette:
     - scheme: slate
-      primary: green
+      primary: red
       accent: cyan
       toggle:
         icon: material/weather-sunny
