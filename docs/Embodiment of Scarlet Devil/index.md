@@ -9,7 +9,7 @@ Charms and the yin-yang orb are her weapons. Additionally, she has the ability t
 
 
 ## The Strange Magician, Marisa Kirisame
-![Alt Tag](assets/Th06Marisa.png "Marisa")
+![Alt Tag](assets\Th06Marisa.png "Marisa")
 
 A girl who lives in isolation from other people, as is the fate of a magician.
 Basically, her wits are sharp, but she generally does not make the best use of them in her daily life.

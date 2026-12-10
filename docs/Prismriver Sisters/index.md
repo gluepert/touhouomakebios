@@ -3,6 +3,9 @@
 ## Eldest Sister: Lunasa Prismriver
 ## Middle Sister: Merlin Prismriver
 ## Youngest Sister: Lyrica Prismriver
+![Alt Tag](assets/Th07Lunasa.png "Lunasa")
+![Alt Tag](assets/Th07Merlin.png "Merlin")
+![Alt Tag](assets/Th07Lyrica.png "Lyrica")
 
 Stage 4 boss, a musical performance group as poltergeists. Noisiness times 3. They have the ability to perform with instruments without hands and feet - times 3.
 
